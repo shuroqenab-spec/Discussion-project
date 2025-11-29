@@ -1,0 +1,16 @@
+.hero{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./hero-img.png);
+ height: 300px;
+  background-size: cover;
+}
+.container {
+    --bs-gutter-x: 19.5rem;
+}
+@media (max-width: 575.98px) {
+  .navbar .container {
+    --bs-gutter-x: 8.5rem;
+}
+}
